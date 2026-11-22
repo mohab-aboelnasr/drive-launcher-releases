@@ -1,8 +1,8 @@
 {
-  "versionCode": 118,
-  "versionName": "20.0",
-  "apk": "https://raw.githubusercontent.com/mohab-aboelnasr/drive-launcher-releases/main/DriveLauncher-20.0.apk",
-  "size": 589471,
-  "sha256": "01686796dd7106594035930b553755b96cd3994e5892a7a2812a99a10680e1f5",
-  "notes": "The route ends by itself when you arrive or when Google Maps finishes guiding; no need to tap stop."
+  "versionCode": 119,
+  "versionName": "20.1",
+  "apk": "https://raw.githubusercontent.com/mohab-aboelnasr/drive-launcher-releases/main/DriveLauncher-20.1.apk",
+  "size": 597663,
+  "sha256": "81b23722e15160403400dcae4e5589ee1819b69b0277b892d23c8927da0c091d",
+  "notes": "Three drive modes: Normal, Sport and Race (a race dashboard instead of the map, top speed and 0-100 timer), each with its own sound. Sport by day is light red; all text readable in Sport at night. Bold, bigger clock and date. Left icons in one stock style. Arabic song titles no longer sit on the track bar. Android icon for Android Auto. Parking: Send on WhatsApp. Sport car: dark windows, no red under the tyres."
 }
