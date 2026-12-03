@@ -1,8 +1,8 @@
 {
-  "versionCode": 119,
-  "versionName": "20.1",
-  "apk": "https://raw.githubusercontent.com/mohab-aboelnasr/drive-launcher-releases/main/DriveLauncher-20.1.apk",
-  "size": 597663,
-  "sha256": "81b23722e15160403400dcae4e5589ee1819b69b0277b892d23c8927da0c091d",
-  "notes": "Three drive modes: Normal, Sport and Race (a race dashboard instead of the map, top speed and 0-100 timer), each with its own sound. Sport by day is light red; all text readable in Sport at night. Bold, bigger clock and date. Left icons in one stock style. Arabic song titles no longer sit on the track bar. Android icon for Android Auto. Parking: Send on WhatsApp. Sport car: dark windows, no red under the tyres."
+  "versionCode": 120,
+  "versionName": "30.0",
+  "apk": "https://raw.githubusercontent.com/mohab-aboelnasr/drive-launcher-releases/main/DriveLauncher-30.0.apk",
+  "size": 605855,
+  "sha256": "468b5ee47b162ebe388dc6955fb9b15eade22904e3570cb0540863feb235522b",
+  "notes": "Version 30: the car is silver in Normal, Sport and Race with turning wheels: an ECO leaf in Normal, flames and speed lines in Sport, crossed checkered flags in Race, and a different entrance for each. Race hides the speed on the right and has a bigger, livelier dial. New Battle mode: a toy tank game in place of the map (pistol, machine gun, RPG), only while parked. Stronger, cleaner Sport and Race sounds. Song titles show in full. The greeting is a square card over the map."
 }
