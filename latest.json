@@ -1,8 +1,8 @@
 {
-  "versionCode": 122,
-  "versionName": "30.2",
-  "apk": "https://raw.githubusercontent.com/mohab-aboelnasr/drive-launcher-releases/main/DriveLauncher-30.2.apk",
+  "versionCode": 123,
+  "versionName": "30.3",
+  "apk": "https://raw.githubusercontent.com/mohab-aboelnasr/drive-launcher-releases/main/DriveLauncher-30.3.apk",
   "size": 798825,
-  "sha256": "79011107d3f5f7033858f814fdd954390fe4370b60be6e00a956a3eb99534890",
-  "notes": "Battle: plays while driving too; waves that speed up, armoured tanks and helicopters with health bars, a supply crate on a parachute, combos, a high score, an AIRSTRIKE button, muzzle flashes, smoke, debris and scorch marks, night sky after dark; the tank is back on top of the weapons. Normal: the ECO badge moved up next to the mode, clear of the car."
+  "sha256": "4e153161868f52657ec765ea8b3a6b5c26e6a536ec764b832d3ed4e0aa4d6766",
+  "notes": "Battle: the tank has its own panel on the right (moving treads, glowing light, smoke, kicks back on every shot) with the time and speed above it; rounds last 90 seconds and end with a YOU'RE A WINNER screen, the score, the best, and Play again."
 }
