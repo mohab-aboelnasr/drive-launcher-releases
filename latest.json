@@ -1,8 +1,8 @@
 {
-  "versionCode": 123,
-  "versionName": "30.3",
-  "apk": "https://raw.githubusercontent.com/mohab-aboelnasr/drive-launcher-releases/main/DriveLauncher-30.3.apk",
+  "versionCode": 124,
+  "versionName": "30.4",
+  "apk": "https://raw.githubusercontent.com/mohab-aboelnasr/drive-launcher-releases/main/DriveLauncher-30.4.apk",
   "size": 798825,
-  "sha256": "4e153161868f52657ec765ea8b3a6b5c26e6a536ec764b832d3ed4e0aa4d6766",
-  "notes": "Battle: the tank has its own panel on the right (moving treads, glowing light, smoke, kicks back on every shot) with the time and speed above it; rounds last 90 seconds and end with a YOU'RE A WINNER screen, the score, the best, and Play again."
+  "sha256": "7256700ad2a1dab16c328385ac8efd6af622c75afd097420bacba0e08ab6473d",
+  "notes": "Battle: the big play area is back; the tank sits on top of the weapons with flashing headlights and fire from the barrel; time at the top and a big speed dial at the bottom left of the game."
 }
