@@ -1,8 +1,8 @@
 {
-  "versionCode": 124,
-  "versionName": "30.4",
-  "apk": "https://raw.githubusercontent.com/mohab-aboelnasr/drive-launcher-releases/main/DriveLauncher-30.4.apk",
+  "versionCode": 125,
+  "versionName": "30.5",
+  "apk": "https://raw.githubusercontent.com/mohab-aboelnasr/drive-launcher-releases/main/DriveLauncher-30.5.apk",
   "size": 798825,
-  "sha256": "7256700ad2a1dab16c328385ac8efd6af622c75afd097420bacba0e08ab6473d",
-  "notes": "Battle: the big play area is back; the tank sits on top of the weapons with flashing headlights and fire from the barrel; time at the top and a big speed dial at the bottom left of the game."
+  "sha256": "1749543f600d5c7b7fcc54ada6eed278271c1b2c59eaf5fef9e598841040f474",
+  "notes": "Live TV keeps its picture while driving (switch in Settings > Media & TV to go back to sound only while moving)."
 }
