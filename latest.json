@@ -1,8 +1,8 @@
 {
-  "versionCode": 131,
-  "versionName": "1.4",
-  "apk": "https://raw.githubusercontent.com/mohab-aboelnasr/drive-launcher-releases/main/DriveLauncher-1.4.apk",
+  "versionCode": 132,
+  "versionName": "1.5",
+  "apk": "https://raw.githubusercontent.com/mohab-aboelnasr/drive-launcher-releases/main/DriveLauncher-1.5.apk",
   "size": 3129868,
-  "sha256": "59f817a8b44e05bd22a87c167a45b8a87a7e686463537ead72a38cdedc4719ae",
-  "notes": "Drive OS 1.4: a wrong date on the unit no longer blocks the internet for the launcher (updates, weather, traffic, phone) \u2014 it uses the real time from GPS. The date on screen comes from GPS too. It tries to correct the unit's own date; if it can't, a card takes you to Date & time in one tap."
+  "sha256": "38047debcfce2d2156a4a89d25c7ae0e013fc7a24ad4faf556e28bebe75b2e64",
+  "notes": "Drive OS 1.5: the left bar always fits the screen (Settings no longer pushed off the bottom when you have many apps)."
 }
