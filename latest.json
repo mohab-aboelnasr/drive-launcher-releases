@@ -1,8 +1,8 @@
 {
-  "versionCode": 141,
-  "versionName": "2.4",
-  "apk": "https://raw.githubusercontent.com/mohab-aboelnasr/drive-launcher-releases/main/DriveLauncher-2.4.apk",
+  "versionCode": 142,
+  "versionName": "2.5",
+  "apk": "https://raw.githubusercontent.com/mohab-aboelnasr/drive-launcher-releases/main/DriveLauncher-2.5.apk",
   "size": 3142156,
-  "sha256": "d4179c4c0a60a3c82ca917007438fd8310720b772db837ce3413fb804f3d525a",
-  "notes": "Drive OS 2.4: directions sound \u2014 Voice / Chime only / Off (button on the route bar and in Settings); the voice is louder and the music dips while it speaks, English if the unit has no Arabic voice. Play/pause circle no longer cut. Music mode easier to find (also in Mood)."
+  "sha256": "e746dd9a5cc9cf7c9a9144c0e8af117fdac221a3d20c20bfa4dcb22961a29d5d",
+  "notes": "Drive OS 2.5: safety for Music mode \u2014 if the unit ever restarts while it starts listening to the music, it won't listen again (the lights follow a steady beat instead)."
 }
