@@ -1,8 +1,8 @@
 {
-  "versionCode": 128,
-  "versionName": "1.1",
-  "apk": "https://raw.githubusercontent.com/mohab-aboelnasr/drive-launcher-releases/main/DriveLauncher-1.1.apk",
+  "versionCode": 129,
+  "versionName": "1.2",
+  "apk": "https://raw.githubusercontent.com/mohab-aboelnasr/drive-launcher-releases/main/DriveLauncher-1.2.apk",
   "size": 3125772,
-  "sha256": "3945ce046085316449366400ab263856e4d60c8f7bdca934fd91c9ee176573bb",
-  "notes": "Drive OS 1.1: Send to car \u2014 share a place from your phone (no app): Settings > Map & route > Send to car shows a QR. Real sports-car sounds for Sport and Race (saved on the unit the first time it's online)."
+  "sha256": "117a29d43bb4f6fb3c9d5ffee39406d1bdecc22e777a45316535b699e86793bb",
+  "notes": "Drive OS 1.2: traffic. With a free TomTom key (send it from the phone page), routes follow today's traffic while online, and the map shows green/orange/red roads. Offline it falls back to BRouter."
 }
