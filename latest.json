@@ -1,8 +1,8 @@
 {
-  "versionCode": 139,
-  "versionName": "2.2",
-  "apk": "https://raw.githubusercontent.com/mohab-aboelnasr/drive-launcher-releases/main/DriveLauncher-2.2.apk",
+  "versionCode": 140,
+  "versionName": "2.3",
+  "apk": "https://raw.githubusercontent.com/mohab-aboelnasr/drive-launcher-releases/main/DriveLauncher-2.3.apk",
   "size": 3138060,
-  "sha256": "4519781314b8bd4e5b580bca652b3d801bc877bc5ee6192d3195fc8ba96aba5f",
-  "notes": "Drive OS 2.2: Music mode \u2014 tap the car > Music: the whole screen lights up with the song (glowing edges, beams on every beat, a light equalizer), in the colours of the song's cover. It asks once to listen to the sound (nothing is recorded)."
+  "sha256": "d6abf0088b7320d0699fc7d99b1f13aeaed3bd8c476375a48b7e60a5aea67943",
+  "notes": "Drive OS 2.3: TomTom key also sent the way newer TomTom accounts expect it."
 }
