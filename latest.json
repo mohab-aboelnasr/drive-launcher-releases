@@ -1,8 +1,8 @@
 {
-  "versionCode": 140,
-  "versionName": "2.3",
-  "apk": "https://raw.githubusercontent.com/mohab-aboelnasr/drive-launcher-releases/main/DriveLauncher-2.3.apk",
-  "size": 3138060,
-  "sha256": "d6abf0088b7320d0699fc7d99b1f13aeaed3bd8c476375a48b7e60a5aea67943",
-  "notes": "Drive OS 2.3: TomTom key also sent the way newer TomTom accounts expect it."
+  "versionCode": 141,
+  "versionName": "2.4",
+  "apk": "https://raw.githubusercontent.com/mohab-aboelnasr/drive-launcher-releases/main/DriveLauncher-2.4.apk",
+  "size": 3142156,
+  "sha256": "d4179c4c0a60a3c82ca917007438fd8310720b772db837ce3413fb804f3d525a",
+  "notes": "Drive OS 2.4: directions sound \u2014 Voice / Chime only / Off (button on the route bar and in Settings); the voice is louder and the music dips while it speaks, English if the unit has no Arabic voice. Play/pause circle no longer cut. Music mode easier to find (also in Mood)."
 }
