@@ -1,8 +1,8 @@
 {
-  "versionCode": 137,
-  "versionName": "2.0",
-  "apk": "https://raw.githubusercontent.com/mohab-aboelnasr/drive-launcher-releases/main/DriveLauncher-2.0.apk",
+  "versionCode": 138,
+  "versionName": "2.1",
+  "apk": "https://raw.githubusercontent.com/mohab-aboelnasr/drive-launcher-releases/main/DriveLauncher-2.1.apk",
   "size": 3133964,
-  "sha256": "c65aad9cabdefda18f6dbf33e0b7b5636663ab6dcf3ddbf0e43af4e8e3c6aa4d",
-  "notes": "Drive OS 2.0: My Places always shows 'From your phone' at the top \u2014 Check (looks now), QR (pair the phone), and whether the car is connected; the place you sent appears there with GO."
+  "sha256": "770aa546560d86fc3e5609382bc30feb5d5cfeae9e602ef4d2e8c87c6986d024",
+  "notes": "Drive OS 2.1: switching Radio <-> Anghami works: starting Anghami while the FM radio plays stops the radio and brings Anghami up for a moment so the sound moves over; after picking the radio, the card stays on the radio even if Anghami still says it's playing."
 }
