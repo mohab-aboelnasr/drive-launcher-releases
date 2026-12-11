@@ -1,8 +1,8 @@
 {
-  "versionCode": 142,
-  "versionName": "2.5",
-  "apk": "https://raw.githubusercontent.com/mohab-aboelnasr/drive-launcher-releases/main/DriveLauncher-2.5.apk",
+  "versionCode": 143,
+  "versionName": "2.6",
+  "apk": "https://raw.githubusercontent.com/mohab-aboelnasr/drive-launcher-releases/main/DriveLauncher-2.6.apk",
   "size": 3142156,
-  "sha256": "e746dd9a5cc9cf7c9a9144c0e8af117fdac221a3d20c20bfa4dcb22961a29d5d",
-  "notes": "Drive OS 2.5: safety for Music mode \u2014 if the unit ever restarts while it starts listening to the music, it won't listen again (the lights follow a steady beat instead)."
+  "sha256": "00973bfc4a21512474695940193c515a6aa7e21eab638e958304dbdb6d7da05d",
+  "notes": "Drive OS 2.6: Music lights moved into Mood (a small one-line button, tap again to stop); the drive modes are back to four."
 }
