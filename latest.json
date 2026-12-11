@@ -1,8 +1,8 @@
 {
-  "versionCode": 130,
-  "versionName": "1.3",
-  "apk": "https://raw.githubusercontent.com/mohab-aboelnasr/drive-launcher-releases/main/DriveLauncher-1.3.apk",
+  "versionCode": 131,
+  "versionName": "1.4",
+  "apk": "https://raw.githubusercontent.com/mohab-aboelnasr/drive-launcher-releases/main/DriveLauncher-1.4.apk",
   "size": 3129868,
-  "sha256": "a1b86c86726daa042b8e5bdcae97bf1ca67680c2937900a6e535730a0a482180",
-  "notes": "Drive OS 1.3: works with the new TomTom keys (MyTomTom): traffic-aware routes from TomTom Orbis, turns worked out from the route, new traffic map tiles."
+  "sha256": "59f817a8b44e05bd22a87c167a45b8a87a7e686463537ead72a38cdedc4719ae",
+  "notes": "Drive OS 1.4: a wrong date on the unit no longer blocks the internet for the launcher (updates, weather, traffic, phone) \u2014 it uses the real time from GPS. The date on screen comes from GPS too. It tries to correct the unit's own date; if it can't, a card takes you to Date & time in one tap."
 }
