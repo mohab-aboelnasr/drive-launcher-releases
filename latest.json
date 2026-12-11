@@ -1,8 +1,8 @@
 {
-  "versionCode": 135,
-  "versionName": "1.8",
-  "apk": "https://raw.githubusercontent.com/mohab-aboelnasr/drive-launcher-releases/main/DriveLauncher-1.8.apk",
+  "versionCode": 136,
+  "versionName": "1.9",
+  "apk": "https://raw.githubusercontent.com/mohab-aboelnasr/drive-launcher-releases/main/DriveLauncher-1.9.apk",
   "size": 3133964,
-  "sha256": "963bfdab013ad2e4c04e7381721fe0413b2b7f2cd0d0fa724b40bc77a621afb8",
-  "notes": "Drive OS 1.8: big map button (the map fills the screen, search and hold a point to save it); the last place sent from your phone stays in My Places; fewer false turn prompts; Settings > Map & route > Test TomTom shows whether the key works and why not."
+  "sha256": "e5230599a408ffc2949f2905c8f33742fc3d7274271bb5c10b5caad95e2f184a",
+  "notes": "Drive OS 1.9: Sport and Race stay on the Toyota blue by day (red accents, no white); the extra SPORT word on the speed scale is gone and the badge shows the mode once; places from the phone arrive even if the car was off (last 12 h), show in My Places, and opening My Places checks the phone at once."
 }
