@@ -1,8 +1,8 @@
 {
-  "versionCode": 138,
-  "versionName": "2.1",
-  "apk": "https://raw.githubusercontent.com/mohab-aboelnasr/drive-launcher-releases/main/DriveLauncher-2.1.apk",
-  "size": 3133964,
-  "sha256": "770aa546560d86fc3e5609382bc30feb5d5cfeae9e602ef4d2e8c87c6986d024",
-  "notes": "Drive OS 2.1: switching Radio <-> Anghami works: starting Anghami while the FM radio plays stops the radio and brings Anghami up for a moment so the sound moves over; after picking the radio, the card stays on the radio even if Anghami still says it's playing."
+  "versionCode": 139,
+  "versionName": "2.2",
+  "apk": "https://raw.githubusercontent.com/mohab-aboelnasr/drive-launcher-releases/main/DriveLauncher-2.2.apk",
+  "size": 3138060,
+  "sha256": "4519781314b8bd4e5b580bca652b3d801bc877bc5ee6192d3195fc8ba96aba5f",
+  "notes": "Drive OS 2.2: Music mode \u2014 tap the car > Music: the whole screen lights up with the song (glowing edges, beams on every beat, a light equalizer), in the colours of the song's cover. It asks once to listen to the sound (nothing is recorded)."
 }
