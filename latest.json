@@ -1,8 +1,8 @@
 {
-  "versionCode": 127,
-  "versionName": "1.0",
-  "apk": "https://raw.githubusercontent.com/mohab-aboelnasr/drive-launcher-releases/main/DriveLauncher-1.0.apk",
-  "size": 3117580,
-  "sha256": "4fcd0801437fc23a1c8cf4ac4645b756a84e0593214e874aab9bde1cfb342561",
-  "notes": "Drive OS 1.0: new name. Toyota blue by day (or always night). My Places: one button, up to 12 places, tap to go on our own map \u2014 no Google; works with no internet once BRouter is installed. Arabic spoken directions. Real recorded mood sounds with a scene on the car card. Small arrival card. Car card shows real rain/fog/dust. Morning: drive time to work. Sport and Race look sharper."
+  "versionCode": 128,
+  "versionName": "1.1",
+  "apk": "https://raw.githubusercontent.com/mohab-aboelnasr/drive-launcher-releases/main/DriveLauncher-1.1.apk",
+  "size": 3125772,
+  "sha256": "3945ce046085316449366400ab263856e4d60c8f7bdca934fd91c9ee176573bb",
+  "notes": "Drive OS 1.1: Send to car \u2014 share a place from your phone (no app): Settings > Map & route > Send to car shows a QR. Real sports-car sounds for Sport and Race (saved on the unit the first time it's online)."
 }

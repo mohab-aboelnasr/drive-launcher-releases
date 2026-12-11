@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0b1a33">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>Send to car</title>
+<style>
+*{box-sizing:border-box;margin:0;font-family:Roboto,-apple-system,"Segoe UI",Arial,sans-serif}
+body{min-height:100vh;background:radial-gradient(120% 70% at 50% 0%,#1a4a80,#06101f 70%);color:#eef3f8;padding:28px 20px 40px}
+.top{display:flex;align-items:center;gap:12px}
+.logo{width:46px;height:46px;border-radius:14px;background:linear-gradient(135deg,#1a73e8,#0b57c9);display:flex;align-items:center;justify-content:center;font-size:24px;box-shadow:0 8px 20px rgba(10,60,160,.45)}
+h1{font-size:24px;font-weight:700}.sub{font-size:13px;color:#9fb8d6;margin-top:2px}
+.card{margin-top:22px;border-radius:20px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);padding:16px}
+label{font-size:12px;letter-spacing:2px;color:#7fb8ff;font-weight:700}
+textarea{width:100%;min-height:96px;margin-top:10px;border-radius:14px;border:1px solid rgba(255,255,255,.15);background:rgba(0,0,0,.25);color:#fff;font-size:16px;padding:12px;resize:vertical}
+input{width:100%;margin-top:10px;border-radius:14px;border:1px solid rgba(255,255,255,.15);background:rgba(0,0,0,.25);color:#fff;font-size:16px;padding:12px}
+.row{display:flex;gap:10px;margin-top:12px}
+button{flex:1;height:52px;border:0;border-radius:14px;font-size:16px;font-weight:700;color:#fff;background:rgba(255,255,255,.1)}
+button.go{background:linear-gradient(90deg,#1a73e8,#0b57c9);height:60px;font-size:19px;margin-top:16px;width:100%;box-shadow:0 10px 24px rgba(10,60,160,.45)}
+button:active{transform:scale(.97)}
+.msg{margin-top:14px;min-height:22px;font-size:15px;text-align:center}
+.ok{color:#8ff0b8}.err{color:#ff9a8a}
+.how{margin-top:22px;font-size:13.5px;color:#9fb8d6;line-height:1.7}
+.how b{color:#dbe9f8}
+.ar{direction:rtl;text-align:right;margin-top:10px}
+.setup{display:none}.need .setup{display:block}.need .main{display:none}
+</style></head>
+<body>
+<div class="top"><div class="logo">🚗</div><div><h1>Send to car</h1><div class="sub">Drive OS · the route starts on the car's screen</div></div></div>
+<div class="main">
+  <div class="card">
+    <label>WHERE TO?</label>
+    <textarea id="t" placeholder="Paste a Google Maps link, an address, or lat,lng"></textarea>
+    <input id="n" placeholder="Name (optional) — e.g. City Stars">
+    <div class="row"><button id="paste">📋 Paste</button><button id="here">📍 Where I am</button></div>
+    <button class="go" id="send">Send to car ➜</button>
+    <div class="msg" id="m"></div>
+  </div>
+  <div class="how"><b>How:</b> in Google Maps on your phone tap <b>Share → Copy link</b>, open this page, tap <b>Paste</b>, then <b>Send</b>. On the car a card appears: <b>From your phone → GO</b>.<br>
+  Tip: in Chrome's menu choose <b>Add to Home screen</b> so this is one tap away.
+  <div class="ar">من جوجل مابس على الموبايل: Share ← Copy link، افتح الصفحة دي، Paste ثم Send. هيطلع على شاشة العربية كارت <b>From your phone → GO</b>. الشاشة لازم يكون عليها نت.</div></div>
+</div>
+<div class="setup card">Open this page by scanning the QR code on the car's screen: <b>Settings → Map &amp; route → Send to car</b>.
+  <div class="ar">افتح الصفحة دي من الـ QR اللي على شاشة العربية: الإعدادات ← Map &amp; route ← Send to car.</div></div>
+<script>
+// the car's private channel comes in the link (#k=...), and is remembered on this phone
+var k = (location.hash.match(/k=([A-Za-z0-9_-]{12,64})/) || [])[1];
+try { if (k) localStorage.setItem('carKey', k); else k = localStorage.getItem('carKey'); } catch (e) {}
+if (!k) document.body.className = 'need';
+var $ = function(i){ return document.getElementById(i); };
+function say(t, c){ var m = $('m'); m.textContent = t; m.className = 'msg ' + (c || ''); }
+// shared straight from another app (?text= / ?url=)
+var q = new URLSearchParams(location.search), shared = [q.get('title'), q.get('text'), q.get('url')].filter(Boolean).join('\n');
+if (shared) $('t').value = shared;
+$('paste').onclick = function(){ if (navigator.clipboard && navigator.clipboard.readText) navigator.clipboard.readText().then(function(x){ $('t').value = x; say(''); }).catch(function(){ say('Long-press the box and choose Paste', 'err'); }); else say('Long-press the box and choose Paste', 'err'); };
+$('here').onclick = function(){
+  if (!navigator.geolocation) { say('No location on this phone', 'err'); return; }
+  say('Finding you…');
+  navigator.geolocation.getCurrentPosition(function(p){ $('t').value = p.coords.latitude.toFixed(6) + ',' + p.coords.longitude.toFixed(6); if (!$('n').value) $('n').value = 'Phone location'; say(''); },
+    function(){ say('Allow location for this page', 'err'); }, { enableHighAccuracy: true, timeout: 15000 });
+};
+$('send').onclick = function(){
+  var body = $('t').value.trim(); if (!body) { say('Paste a link or an address first', 'err'); return; }
+  say('Sending…');
+  var h = { 'Title': encodeURIComponent($('n').value.trim() || '') };
+  fetch('https://ntfy.sh/' + k, { method: 'POST', body: body, headers: h }).then(function(r){
+    if (!r.ok) throw 0; say('✓ Sent — check the car screen', 'ok'); if (navigator.vibrate) navigator.vibrate(60);
+  }).catch(function(){ say('Could not send — is the phone online?', 'err'); });
+};
+</script>
+</body></html>
