@@ -1,8 +1,8 @@
 {
-  "versionCode": 129,
-  "versionName": "1.2",
-  "apk": "https://raw.githubusercontent.com/mohab-aboelnasr/drive-launcher-releases/main/DriveLauncher-1.2.apk",
-  "size": 3125772,
-  "sha256": "117a29d43bb4f6fb3c9d5ffee39406d1bdecc22e777a45316535b699e86793bb",
-  "notes": "Drive OS 1.2: traffic. With a free TomTom key (send it from the phone page), routes follow today's traffic while online, and the map shows green/orange/red roads. Offline it falls back to BRouter."
+  "versionCode": 130,
+  "versionName": "1.3",
+  "apk": "https://raw.githubusercontent.com/mohab-aboelnasr/drive-launcher-releases/main/DriveLauncher-1.3.apk",
+  "size": 3129868,
+  "sha256": "a1b86c86726daa042b8e5bdcae97bf1ca67680c2937900a6e535730a0a482180",
+  "notes": "Drive OS 1.3: works with the new TomTom keys (MyTomTom): traffic-aware routes from TomTom Orbis, turns worked out from the route, new traffic map tiles."
 }
