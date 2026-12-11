@@ -1,8 +1,8 @@
 {
-  "versionCode": 126,
-  "versionName": "31.0",
-  "apk": "https://raw.githubusercontent.com/mohab-aboelnasr/drive-launcher-releases/main/DriveLauncher-31.0.apk",
-  "size": 2994700,
-  "sha256": "2ec0c2e48901ac0f0dca4c833d5c6b89759320b47c6df53733b3f212b448096a",
-  "notes": "31.0: Mood sounds (fire, rain, wind, waves, birds, night) under your music; alerts never quieter than your chosen level, music dips while they play; louder Sport/Race; tidy music card; all pop-ups map-wide; TV warning you tap away, reminds every 10 min; Quran label and offline save on the reciter cards; tap the car for drive modes; Games: Battle with boss, missions, power-ups and ranks + new Road Rush following your real speed."
+  "versionCode": 127,
+  "versionName": "1.0",
+  "apk": "https://raw.githubusercontent.com/mohab-aboelnasr/drive-launcher-releases/main/DriveLauncher-1.0.apk",
+  "size": 3117580,
+  "sha256": "4fcd0801437fc23a1c8cf4ac4645b756a84e0593214e874aab9bde1cfb342561",
+  "notes": "Drive OS 1.0: new name. Toyota blue by day (or always night). My Places: one button, up to 12 places, tap to go on our own map \u2014 no Google; works with no internet once BRouter is installed. Arabic spoken directions. Real recorded mood sounds with a scene on the car card. Small arrival card. Car card shows real rain/fog/dust. Morning: drive time to work. Sport and Race look sharper."
 }
