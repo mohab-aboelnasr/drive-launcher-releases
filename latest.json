@@ -1,8 +1,8 @@
 {
-  "versionCode": 132,
-  "versionName": "1.5",
-  "apk": "https://raw.githubusercontent.com/mohab-aboelnasr/drive-launcher-releases/main/DriveLauncher-1.5.apk",
+  "versionCode": 133,
+  "versionName": "1.6",
+  "apk": "https://raw.githubusercontent.com/mohab-aboelnasr/drive-launcher-releases/main/DriveLauncher-1.6.apk",
   "size": 3129868,
-  "sha256": "38047debcfce2d2156a4a89d25c7ae0e013fc7a24ad4faf556e28bebe75b2e64",
-  "notes": "Drive OS 1.5: the left bar always fits the screen (Settings no longer pushed off the bottom when you have many apps)."
+  "sha256": "f87ca03fb108487e03c62453b7c9b345fa612b03f4732f13d569301344094502",
+  "notes": "Drive OS 1.6: the left bar always fits; Radio removed from it (it has its own tile); the full map is back (buildings, shops, house numbers) while online \u2014 the saved Egypt map takes over offline."
 }
