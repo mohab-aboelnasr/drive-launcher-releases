@@ -1,8 +1,8 @@
 {
-  "versionCode": 143,
-  "versionName": "2.6",
-  "apk": "https://raw.githubusercontent.com/mohab-aboelnasr/drive-launcher-releases/main/DriveLauncher-2.6.apk",
+  "versionCode": 144,
+  "versionName": "2.7",
+  "apk": "https://raw.githubusercontent.com/mohab-aboelnasr/drive-launcher-releases/main/DriveLauncher-2.7.apk",
   "size": 3142156,
-  "sha256": "00973bfc4a21512474695940193c515a6aa7e21eab638e958304dbdb6d7da05d",
-  "notes": "Drive OS 2.6: Music lights moved into Mood (a small one-line button, tap again to stop); the drive modes are back to four."
+  "sha256": "075a2c65d9cc12029c1432a738402e36482d1942047d7caf367f8e27412f1be2",
+  "notes": "Drive OS 2.7: the X on every card (player, places, mood, arrival...) is bigger and easier to hit."
 }
