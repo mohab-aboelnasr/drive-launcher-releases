@@ -1,8 +1,8 @@
 {
-  "versionCode": 125,
-  "versionName": "30.5",
-  "apk": "https://raw.githubusercontent.com/mohab-aboelnasr/drive-launcher-releases/main/DriveLauncher-30.5.apk",
-  "size": 798825,
-  "sha256": "1749543f600d5c7b7fcc54ada6eed278271c1b2c59eaf5fef9e598841040f474",
-  "notes": "Live TV keeps its picture while driving (switch in Settings > Media & TV to go back to sound only while moving)."
+  "versionCode": 126,
+  "versionName": "31.0",
+  "apk": "https://raw.githubusercontent.com/mohab-aboelnasr/drive-launcher-releases/main/DriveLauncher-31.0.apk",
+  "size": 2994700,
+  "sha256": "2ec0c2e48901ac0f0dca4c833d5c6b89759320b47c6df53733b3f212b448096a",
+  "notes": "31.0: Mood sounds (fire, rain, wind, waves, birds, night) under your music; alerts never quieter than your chosen level, music dips while they play; louder Sport/Race; tidy music card; all pop-ups map-wide; TV warning you tap away, reminds every 10 min; Quran label and offline save on the reciter cards; tap the car for drive modes; Games: Battle with boss, missions, power-ups and ranks + new Road Rush following your real speed."
 }
