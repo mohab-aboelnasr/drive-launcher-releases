@@ -1,8 +1,8 @@
 {
-  "versionCode": 136,
-  "versionName": "1.9",
-  "apk": "https://raw.githubusercontent.com/mohab-aboelnasr/drive-launcher-releases/main/DriveLauncher-1.9.apk",
+  "versionCode": 137,
+  "versionName": "2.0",
+  "apk": "https://raw.githubusercontent.com/mohab-aboelnasr/drive-launcher-releases/main/DriveLauncher-2.0.apk",
   "size": 3133964,
-  "sha256": "e5230599a408ffc2949f2905c8f33742fc3d7274271bb5c10b5caad95e2f184a",
-  "notes": "Drive OS 1.9: Sport and Race stay on the Toyota blue by day (red accents, no white); the extra SPORT word on the speed scale is gone and the badge shows the mode once; places from the phone arrive even if the car was off (last 12 h), show in My Places, and opening My Places checks the phone at once."
+  "sha256": "c65aad9cabdefda18f6dbf33e0b7b5636663ab6dcf3ddbf0e43af4e8e3c6aa4d",
+  "notes": "Drive OS 2.0: My Places always shows 'From your phone' at the top \u2014 Check (looks now), QR (pair the phone), and whether the car is connected; the place you sent appears there with GO."
 }
