@@ -1,8 +1,8 @@
 {
-  "versionCode": 134,
-  "versionName": "1.7",
-  "apk": "https://raw.githubusercontent.com/mohab-aboelnasr/drive-launcher-releases/main/DriveLauncher-1.7.apk",
-  "size": 3129868,
-  "sha256": "938845c75b1a580c072dce2ed85001980962f7137631cdb6949a06067f9b6f58",
-  "notes": "Drive OS 1.7: tapping the map opens My Places (our own navigation) \u2014 Google Maps no longer opens unless you turn it on in Settings."
+  "versionCode": 135,
+  "versionName": "1.8",
+  "apk": "https://raw.githubusercontent.com/mohab-aboelnasr/drive-launcher-releases/main/DriveLauncher-1.8.apk",
+  "size": 3133964,
+  "sha256": "963bfdab013ad2e4c04e7381721fe0413b2b7f2cd0d0fa724b40bc77a621afb8",
+  "notes": "Drive OS 1.8: big map button (the map fills the screen, search and hold a point to save it); the last place sent from your phone stays in My Places; fewer false turn prompts; Settings > Map & route > Test TomTom shows whether the key works and why not."
 }
