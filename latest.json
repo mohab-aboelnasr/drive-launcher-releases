@@ -1,8 +1,8 @@
 {
-  "versionCode": 133,
-  "versionName": "1.6",
-  "apk": "https://raw.githubusercontent.com/mohab-aboelnasr/drive-launcher-releases/main/DriveLauncher-1.6.apk",
+  "versionCode": 134,
+  "versionName": "1.7",
+  "apk": "https://raw.githubusercontent.com/mohab-aboelnasr/drive-launcher-releases/main/DriveLauncher-1.7.apk",
   "size": 3129868,
-  "sha256": "f87ca03fb108487e03c62453b7c9b345fa612b03f4732f13d569301344094502",
-  "notes": "Drive OS 1.6: the left bar always fits; Radio removed from it (it has its own tile); the full map is back (buildings, shops, house numbers) while online \u2014 the saved Egypt map takes over offline."
+  "sha256": "938845c75b1a580c072dce2ed85001980962f7137631cdb6949a06067f9b6f58",
+  "notes": "Drive OS 1.7: tapping the map opens My Places (our own navigation) \u2014 Google Maps no longer opens unless you turn it on in Settings."
 }
