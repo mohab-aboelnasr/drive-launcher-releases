@@ -1,8 +1,8 @@
 {
-  "versionCode": 145,
-  "versionName": "2.8",
-  "apk": "https://raw.githubusercontent.com/mohab-aboelnasr/drive-launcher-releases/main/DriveLauncher-2.8.apk",
+  "versionCode": 146,
+  "versionName": "3.0",
+  "apk": "https://raw.githubusercontent.com/mohab-aboelnasr/drive-launcher-releases/main/DriveLauncher-3.0.apk",
   "size": 3142156,
-  "sha256": "22a3d3095a69d8d713e3705218e382bd534f6a5693bd78560d85d6e8d2fecfd4",
-  "notes": "Drive OS 2.8: no more dark corner at the top of the map when it turns with the car."
+  "sha256": "d42031d115923869829e6800791584fe23f4343a1b67953b4371556cd695e83c",
+  "notes": "Drive OS 3.0: TomTom navigation. While online: the TomTom map (day and night), the route drawn on TomTom's own roads, real turn-by-turn directions with street names (voice in Arabic), routes by today's traffic, checked again every 6 minutes. Offline: the saved Egypt map and BRouter, as before."
 }
