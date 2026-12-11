@@ -1,8 +1,8 @@
 {
-  "versionCode": 144,
-  "versionName": "2.7",
-  "apk": "https://raw.githubusercontent.com/mohab-aboelnasr/drive-launcher-releases/main/DriveLauncher-2.7.apk",
+  "versionCode": 145,
+  "versionName": "2.8",
+  "apk": "https://raw.githubusercontent.com/mohab-aboelnasr/drive-launcher-releases/main/DriveLauncher-2.8.apk",
   "size": 3142156,
-  "sha256": "075a2c65d9cc12029c1432a738402e36482d1942047d7caf367f8e27412f1be2",
-  "notes": "Drive OS 2.7: the X on every card (player, places, mood, arrival...) is bigger and easier to hit."
+  "sha256": "22a3d3095a69d8d713e3705218e382bd534f6a5693bd78560d85d6e8d2fecfd4",
+  "notes": "Drive OS 2.8: no more dark corner at the top of the map when it turns with the car."
 }
