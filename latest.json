@@ -1,8 +1,8 @@
 {
-  "versionCode": 147,
-  "versionName": "3.1",
-  "apk": "https://raw.githubusercontent.com/mohab-aboelnasr/drive-launcher-releases/main/DriveLauncher-3.1.apk",
+  "versionCode": 148,
+  "versionName": "3.2",
+  "apk": "https://raw.githubusercontent.com/mohab-aboelnasr/drive-launcher-releases/main/DriveLauncher-3.2.apk",
   "size": 3142156,
-  "sha256": "f6654174484d9c7040402a7940c07d9048cd3f512ec9d21a4cd1dce146f46888",
-  "notes": "Drive OS 3.1: lighter and faster \u2014 start-up extras (offline routing link, engine sounds, phone check) wait until the screen is up, and glowing effects that redrew the screen forever now rest after a few seconds. Seat-belt card once per drive (not twice, not at a long red light). Pop-up cards sit just under the map's header, over the map."
+  "sha256": "bbc43524d38a089a2c4a67d569f9387838cb19116709fccba8565b632f770df0",
+  "notes": "Drive OS 3.2: the map is really TomTom while online \u2014 the car checks which TomTom map the key can draw, the corner says \u00a9 TomTom, a weak connection no longer drops it to OpenStreetMap for good (it comes back after 3 min), and offline it uses the saved map. The blue line is steady: off-route is measured to the road itself (on long straight roads it used to think you left the route and kept re-planning), it re-plans only when you stay off it for a few seconds, the line starts on the road under the car and moves with it, and the arrow sits on the line. Also everything from 3.1: lighter start, belt once per drive, pop-ups under the map header."
 }
