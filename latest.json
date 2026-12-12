@@ -1,8 +1,8 @@
 {
-  "versionCode": 146,
-  "versionName": "3.0",
-  "apk": "https://raw.githubusercontent.com/mohab-aboelnasr/drive-launcher-releases/main/DriveLauncher-3.0.apk",
+  "versionCode": 147,
+  "versionName": "3.1",
+  "apk": "https://raw.githubusercontent.com/mohab-aboelnasr/drive-launcher-releases/main/DriveLauncher-3.1.apk",
   "size": 3142156,
-  "sha256": "d42031d115923869829e6800791584fe23f4343a1b67953b4371556cd695e83c",
-  "notes": "Drive OS 3.0: TomTom navigation. While online: the TomTom map (day and night), the route drawn on TomTom's own roads, real turn-by-turn directions with street names (voice in Arabic), routes by today's traffic, checked again every 6 minutes. Offline: the saved Egypt map and BRouter, as before."
+  "sha256": "f6654174484d9c7040402a7940c07d9048cd3f512ec9d21a4cd1dce146f46888",
+  "notes": "Drive OS 3.1: lighter and faster \u2014 start-up extras (offline routing link, engine sounds, phone check) wait until the screen is up, and glowing effects that redrew the screen forever now rest after a few seconds. Seat-belt card once per drive (not twice, not at a long red light). Pop-up cards sit just under the map's header, over the map."
 }
