@@ -1,8 +1,8 @@
 {
-  "versionCode": 149,
-  "versionName": "3.3",
-  "apk": "https://raw.githubusercontent.com/mohab-aboelnasr/drive-launcher-releases/main/DriveLauncher-3.3.apk",
+  "versionCode": 150,
+  "versionName": "3.4",
+  "apk": "https://raw.githubusercontent.com/mohab-aboelnasr/drive-launcher-releases/main/DriveLauncher-3.4.apk",
   "size": 3146252,
-  "sha256": "c2fa0b0212bd5e810f514a1b8466cb03d00c4131aaa89e73b1f40f831210902b",
-  "notes": "Drive OS 3.3: the green directions card says it on one clear line (shorter words, the size fits the card, nothing cut). The map's corner label (\u00a9 TomTom / \u00a9 OpenStreetMap) stays visible above the arrival bar while navigating."
+  "sha256": "da414c8868441585bb8e280704ed182b080abceb4b7b91214dd2c1194b73d38f",
+  "notes": "Drive OS 3.4: the directions voice speaks again with the FM radio on (it used to stay silent whenever the radio was playing) \u2014 over the radio, without stopping it. If the voice engine doesn't start, it tries again and chimes meanwhile. Plus 3.3: one-line directions card, visible \u00a9 TomTom label."
 }
