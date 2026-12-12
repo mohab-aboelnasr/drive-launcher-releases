@@ -1,8 +1,8 @@
 {
-  "versionCode": 148,
-  "versionName": "3.2",
-  "apk": "https://raw.githubusercontent.com/mohab-aboelnasr/drive-launcher-releases/main/DriveLauncher-3.2.apk",
-  "size": 3142156,
-  "sha256": "bbc43524d38a089a2c4a67d569f9387838cb19116709fccba8565b632f770df0",
-  "notes": "Drive OS 3.2: the map is really TomTom while online \u2014 the car checks which TomTom map the key can draw, the corner says \u00a9 TomTom, a weak connection no longer drops it to OpenStreetMap for good (it comes back after 3 min), and offline it uses the saved map. The blue line is steady: off-route is measured to the road itself (on long straight roads it used to think you left the route and kept re-planning), it re-plans only when you stay off it for a few seconds, the line starts on the road under the car and moves with it, and the arrow sits on the line. Also everything from 3.1: lighter start, belt once per drive, pop-ups under the map header."
+  "versionCode": 149,
+  "versionName": "3.3",
+  "apk": "https://raw.githubusercontent.com/mohab-aboelnasr/drive-launcher-releases/main/DriveLauncher-3.3.apk",
+  "size": 3146252,
+  "sha256": "c2fa0b0212bd5e810f514a1b8466cb03d00c4131aaa89e73b1f40f831210902b",
+  "notes": "Drive OS 3.3: the green directions card says it on one clear line (shorter words, the size fits the card, nothing cut). The map's corner label (\u00a9 TomTom / \u00a9 OpenStreetMap) stays visible above the arrival bar while navigating."
 }
