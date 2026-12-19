@@ -1,8 +1,8 @@
 {
-  "versionCode": 151,
-  "versionName": "3.5",
-  "apk": "https://raw.githubusercontent.com/mohab-aboelnasr/drive-launcher-releases/main/DriveLauncher-3.5.apk",
-  "size": 3150348,
-  "sha256": "fe2c89737c78799d08985d12197c6374e8aa3d9bf17e525868905aa1a15ac924",
-  "notes": "Drive OS 3.5: music card fixed \u2014 Anghami plays at once (no Starting screen, no jumping in and out), the radio's buttons only control the radio, picking the radio pauses the other player first and the radio gets 4 s to tune before home comes back, and while the FM radio plays our small sounds stay quiet (they could switch the unit off the radio). Music lights no longer listen to the sound output (it could freeze the audio). Live TV: the driving cover is solid and steady (no flicker in traffic, no fade, no sound) and asks once per drive. New: Hits \u2014 this week's top Arabic songs (Billboard Arabic Hot 100), played in your own Anghami, next goes down the chart. Radar alert shows the word and a radar sign, no speed number. Road Rush crash sounds like a car crash. Date card only when the date is really wrong. Map is lighter (30 fps glide)."
+  "versionCode": 152,
+  "versionName": "3.6",
+  "apk": "https://raw.githubusercontent.com/mohab-aboelnasr/drive-launcher-releases/main/DriveLauncher-3.6.apk",
+  "size": 3154504,
+  "sha256": "57da5dc501590b717a07fcf67972090974a3396ec92657a5a05946d7c9f8ab26",
+  "notes": "Drive OS 3.6: Hits play right on the screen \u2014 this week's Billboard Arabic Hot 100 in YouTube's official player over the bottom of the map card, one after another, with previous / pause / next / close (the card's next button moves down the chart too). Needs a free YouTube key once: Settings \u2192 Media \u2192 YouTube key, or send it from the phone page. The radio and other players stop while Hits play; it pauses when you leave the home screen."
 }
