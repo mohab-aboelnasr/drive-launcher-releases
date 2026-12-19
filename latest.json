@@ -1,8 +1,8 @@
 {
-  "versionCode": 150,
-  "versionName": "3.4",
-  "apk": "https://raw.githubusercontent.com/mohab-aboelnasr/drive-launcher-releases/main/DriveLauncher-3.4.apk",
-  "size": 3146252,
-  "sha256": "da414c8868441585bb8e280704ed182b080abceb4b7b91214dd2c1194b73d38f",
-  "notes": "Drive OS 3.4: the directions voice speaks again with the FM radio on (it used to stay silent whenever the radio was playing) \u2014 over the radio, without stopping it. If the voice engine doesn't start, it tries again and chimes meanwhile. Plus 3.3: one-line directions card, visible \u00a9 TomTom label."
+  "versionCode": 151,
+  "versionName": "3.5",
+  "apk": "https://raw.githubusercontent.com/mohab-aboelnasr/drive-launcher-releases/main/DriveLauncher-3.5.apk",
+  "size": 3150348,
+  "sha256": "fe2c89737c78799d08985d12197c6374e8aa3d9bf17e525868905aa1a15ac924",
+  "notes": "Drive OS 3.5: music card fixed \u2014 Anghami plays at once (no Starting screen, no jumping in and out), the radio's buttons only control the radio, picking the radio pauses the other player first and the radio gets 4 s to tune before home comes back, and while the FM radio plays our small sounds stay quiet (they could switch the unit off the radio). Music lights no longer listen to the sound output (it could freeze the audio). Live TV: the driving cover is solid and steady (no flicker in traffic, no fade, no sound) and asks once per drive. New: Hits \u2014 this week's top Arabic songs (Billboard Arabic Hot 100), played in your own Anghami, next goes down the chart. Radar alert shows the word and a radar sign, no speed number. Road Rush crash sounds like a car crash. Date card only when the date is really wrong. Map is lighter (30 fps glide)."
 }
