@@ -1,8 +1,8 @@
 {
-  "versionCode": 152,
-  "versionName": "3.6",
-  "apk": "https://raw.githubusercontent.com/mohab-aboelnasr/drive-launcher-releases/main/DriveLauncher-3.6.apk",
+  "versionCode": 153,
+  "versionName": "3.7",
+  "apk": "https://raw.githubusercontent.com/mohab-aboelnasr/drive-launcher-releases/main/DriveLauncher-3.7.apk",
   "size": 3154504,
-  "sha256": "57da5dc501590b717a07fcf67972090974a3396ec92657a5a05946d7c9f8ab26",
-  "notes": "Drive OS 3.6: Hits play right on the screen \u2014 this week's Billboard Arabic Hot 100 in YouTube's official player over the bottom of the map card, one after another, with previous / pause / next / close (the card's next button moves down the chart too). Needs a free YouTube key once: Settings \u2192 Media \u2192 YouTube key, or send it from the phone page. The radio and other players stop while Hits play; it pauses when you leave the home screen."
+  "sha256": "5195191fdf8b8142505e67a7e064cf2b913bbe81d815ea43f1ac4004e8e3eb3b",
+  "notes": "Drive OS 3.7: the Hits button is removed from the left rail. Everything from 3.5 stays: smoother music card, radio fixes, steady Live TV, radar sign, car-crash sound in Road Rush."
 }
