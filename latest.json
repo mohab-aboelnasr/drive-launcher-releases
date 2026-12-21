@@ -1,8 +1,8 @@
 {
-  "versionCode": 153,
-  "versionName": "3.7",
-  "apk": "https://raw.githubusercontent.com/mohab-aboelnasr/drive-launcher-releases/main/DriveLauncher-3.7.apk",
+  "versionCode": 154,
+  "versionName": "3.8",
+  "apk": "https://raw.githubusercontent.com/mohab-aboelnasr/drive-launcher-releases/main/DriveLauncher-3.8.apk",
   "size": 3154504,
-  "sha256": "5195191fdf8b8142505e67a7e064cf2b913bbe81d815ea43f1ac4004e8e3eb3b",
-  "notes": "Drive OS 3.7: the Hits button is removed from the left rail. Everything from 3.5 stays: smoother music card, radio fixes, steady Live TV, radar sign, car-crash sound in Road Rush."
+  "sha256": "b2d416cfbd6b74eab7a40c326440d76d4886d5f7f2e7c18ee6e1b93050fec978",
+  "notes": "Drive OS 3.8: the sound fix. Alerts and voice prompts no longer change the system volume or take audio focus \u2014 raising the volume and setting it back could leave it at 0 (then Anghami stopped and asked to turn the volume up), and taking focus paused Anghami. Our sounds now play as navigation prompts, mixed over the music and the radio instead of switching the unit's source. If the volume was left at 0, it's set back to the middle once. Settings \u2192 Sounds \u2192 How alerts sound has the old way as a switch, just in case."
 }
