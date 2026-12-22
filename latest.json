@@ -1,8 +1,8 @@
 {
-  "versionCode": 154,
-  "versionName": "3.8",
-  "apk": "https://raw.githubusercontent.com/mohab-aboelnasr/drive-launcher-releases/main/DriveLauncher-3.8.apk",
+  "versionCode": 155,
+  "versionName": "3.9",
+  "apk": "https://raw.githubusercontent.com/mohab-aboelnasr/drive-launcher-releases/main/DriveLauncher-3.9.apk",
   "size": 3154504,
-  "sha256": "b2d416cfbd6b74eab7a40c326440d76d4886d5f7f2e7c18ee6e1b93050fec978",
-  "notes": "Drive OS 3.8: the sound fix. Alerts and voice prompts no longer change the system volume or take audio focus \u2014 raising the volume and setting it back could leave it at 0 (then Anghami stopped and asked to turn the volume up), and taking focus paused Anghami. Our sounds now play as navigation prompts, mixed over the music and the radio instead of switching the unit's source. If the volume was left at 0, it's set back to the middle once. Settings \u2192 Sounds \u2192 How alerts sound has the old way as a switch, just in case."
+  "sha256": "403f886cacfea89663f016af0e7b48e0d403d8939f335e29ec092e2581aad9c1",
+  "notes": "Drive OS 3.9: sound guard. When the sound is off (volume 0 or muted by the unit or an app), the Audio card shows a red 'Sound is off \u2014 tap to turn it on' bar; pressing play on Anghami or the radio, the play button, and starting the car bring it back to your last level by themselves. Every time the sound goes off or comes back, the Log says so and what was playing \u2014 so the real cause shows up."
 }
