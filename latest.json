@@ -1,8 +1,8 @@
 {
-  "versionCode": 157,
-  "versionName": "3.11",
-  "apk": "https://raw.githubusercontent.com/mohab-aboelnasr/drive-launcher-releases/main/DriveLauncher-3.11.apk",
+  "versionCode": 158,
+  "versionName": "3.12",
+  "apk": "https://raw.githubusercontent.com/mohab-aboelnasr/drive-launcher-releases/main/DriveLauncher-3.12.apk",
   "size": 3154504,
-  "sha256": "9c0ff57eea6f3429952f743c5c00244efae7073549fcda62031a7e0456ecfb38",
-  "notes": "Drive OS 3.11: hands-off sound. Tapping Radio or Anghami now simply opens the app, like the stock screen \u2014 Drive OS no longer stops or closes the radio, pauses players or changes the volume. That switching fought the unit's own sound system and left it stuck on the radio with Android's sound forced to 0. The unit switches the sound itself again."
+  "sha256": "b3ca1840e9ff55db91723cb1b2b9e2d970b46886b7e380a877e4b43360b5a52b",
+  "notes": "Drive OS 3.12: a red bar on the Audio card when Android's media volume is 0 \u2014 tap it to raise it (Android's own volume slider shows; if the unit refuses, its sound settings open). The same button is in Settings \u2192 General \u2192 System."
 }
