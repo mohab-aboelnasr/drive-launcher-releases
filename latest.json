@@ -1,8 +1,8 @@
 {
-  "versionCode": 155,
-  "versionName": "3.9",
-  "apk": "https://raw.githubusercontent.com/mohab-aboelnasr/drive-launcher-releases/main/DriveLauncher-3.9.apk",
+  "versionCode": 156,
+  "versionName": "3.10",
+  "apk": "https://raw.githubusercontent.com/mohab-aboelnasr/drive-launcher-releases/main/DriveLauncher-3.10.apk",
   "size": 3154504,
-  "sha256": "403f886cacfea89663f016af0e7b48e0d403d8939f335e29ec092e2581aad9c1",
-  "notes": "Drive OS 3.9: sound guard. When the sound is off (volume 0 or muted by the unit or an app), the Audio card shows a red 'Sound is off \u2014 tap to turn it on' bar; pressing play on Anghami or the radio, the play button, and starting the car bring it back to your last level by themselves. Every time the sound goes off or comes back, the Log says so and what was playing \u2014 so the real cause shows up."
+  "sha256": "533da379587f035028dbfd9851400b479a43fd35f66aa0bcc30136a305e13484",
+  "notes": "Drive OS 3.10: the screen was setting the Android sound level to 0 at start-up (the knob number stays, but apps hear nothing \u2014 Anghami says turn volume up). Now Drive OS puts it back by itself at start-up, every time you come back home, and whenever it jumps straight to 0 or gets muted. Leaving the radio for Anghami now closes the radio app so the unit really hands the sound over (Anghami used to 'play' in silence). The Log has a SOUND NOW box at the top and its own sound & music list."
 }
