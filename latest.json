@@ -1,8 +1,8 @@
 {
-  "versionCode": 156,
-  "versionName": "3.10",
-  "apk": "https://raw.githubusercontent.com/mohab-aboelnasr/drive-launcher-releases/main/DriveLauncher-3.10.apk",
+  "versionCode": 157,
+  "versionName": "3.11",
+  "apk": "https://raw.githubusercontent.com/mohab-aboelnasr/drive-launcher-releases/main/DriveLauncher-3.11.apk",
   "size": 3154504,
-  "sha256": "533da379587f035028dbfd9851400b479a43fd35f66aa0bcc30136a305e13484",
-  "notes": "Drive OS 3.10: the screen was setting the Android sound level to 0 at start-up (the knob number stays, but apps hear nothing \u2014 Anghami says turn volume up). Now Drive OS puts it back by itself at start-up, every time you come back home, and whenever it jumps straight to 0 or gets muted. Leaving the radio for Anghami now closes the radio app so the unit really hands the sound over (Anghami used to 'play' in silence). The Log has a SOUND NOW box at the top and its own sound & music list."
+  "sha256": "9c0ff57eea6f3429952f743c5c00244efae7073549fcda62031a7e0456ecfb38",
+  "notes": "Drive OS 3.11: hands-off sound. Tapping Radio or Anghami now simply opens the app, like the stock screen \u2014 Drive OS no longer stops or closes the radio, pauses players or changes the volume. That switching fought the unit's own sound system and left it stuck on the radio with Android's sound forced to 0. The unit switches the sound itself again."
 }
