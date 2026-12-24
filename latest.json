@@ -1,8 +1,8 @@
 {
-  "versionCode": 158,
-  "versionName": "3.12",
-  "apk": "https://raw.githubusercontent.com/mohab-aboelnasr/drive-launcher-releases/main/DriveLauncher-3.12.apk",
+  "versionCode": 159,
+  "versionName": "3.13",
+  "apk": "https://raw.githubusercontent.com/mohab-aboelnasr/drive-launcher-releases/main/DriveLauncher-3.13.apk",
   "size": 3154504,
-  "sha256": "b3ca1840e9ff55db91723cb1b2b9e2d970b46886b7e380a877e4b43360b5a52b",
-  "notes": "Drive OS 3.12: a red bar on the Audio card when Android's media volume is 0 \u2014 tap it to raise it (Android's own volume slider shows; if the unit refuses, its sound settings open). The same button is in Settings \u2192 General \u2192 System."
+  "sha256": "49018da4219bc81c0bfa7d8e2a7d5a4cdb5f7832beeb9908af957405bc1c6fe0",
+  "notes": "Drive OS 3.13: the red volume bar is gone, and Drive OS no longer touches the volume at all. It now asks the unit itself who has the sound (radio or apps) and switches with the unit's own command, once, and checks that it happened. The radio app is kept alive while the radio is on, and start-up no longer pushes the radio away while it is opening."
 }
